@@ -9,6 +9,8 @@
   },
   "keywords": [
     "homebridge-plugin",
+    "supports-hap",
+    "supports-matter",
     "automation-hat",
     "automation-phat",
     "homebridge",
