@@ -1,6 +1,6 @@
 {
   "name": "homebridge-intercom-automation-hat",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Homebridge plugin to expose an intercom's doorbell and opener through an Raspberry Pi and Pimoroni Automation (p)Hat",
   "main": "index.js",
   "engines": {
@@ -17,17 +17,13 @@
     "homekit"
   ],
   "author": "rooi",
-  "funding": {
-    "type" : "paypal",
-    "url" : "https://paypal.me/rooirooi"
-  },
   "license": "MIT",
   "dependencies": {
     "python-shell": "^1.0.8"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/rooi/homebridge-intercom-automation-hat"
+    "url": "git+https://github.com/rooi/homebridge-intercom-automation-hat.git"
   },
   "homepage": "https://github.com/rooi/homebridge-intercom-automation-hat/blob/master/README.md"
 }
